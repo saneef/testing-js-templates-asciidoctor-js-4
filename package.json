@@ -1,7 +1,6 @@
 {
 	"name": "testing-asciidoctor-4",
 	"main": "index.js",
-	"type": "module",
 	"devDependencies": {
 		"@asciidoctor/core": "^4.0.0"
 	}

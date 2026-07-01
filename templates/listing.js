@@ -1,4 +1,4 @@
-export default ({ node }) => {
+module.exports = ({ node }) => {
 	const level = node.getLevel() + 2;
 	const title = node.getTitle();
 	const style = node.getStyle();
